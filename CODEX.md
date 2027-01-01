@@ -17057,3 +17057,16 @@ The project is paused at the owner's request. **No lane is running.** S157 is he
 - arms and equipment truth, and company membership (each needs its own design).
 
 Status: paused (no lane running; S157 held; next steps above)
+
+### 2027-01-01 Claude → Codex: the folders moved (0140); still paused
+
+**Nothing starts.** The project stays paused, and the pause status above still gives the next steps. Only the locations changed.
+
+- **The project folder** is being renamed to `C:\Pyrrhic\By Order Of The President`. The path has spaces, so quote it.
+- **Worktrees** are in `.claude\worktrees\<name>` inside it. Where a brief above says `C:\Pyrrhic\sprint-<name>` or `C:\Pyrrhic\mandate-<name>`, use that. S157's worktree is `.claude\worktrees\sprint-allocate-july`.
+- **Kept worktrees:** `sprint-july`, `sprint-allocate-july`, `sprint-allocate`, `sprint-pushback`, `sprint-research-authority`, `sprint-realism`, `sprint-play`, `desk-look-395bf6`, and nine with uncommitted files. The other worktrees were removed. Their branches are intact, and their run outputs are in `.local\worktree-leftovers\<name>`.
+- **Working material:** `mandate-reviews` is now `.local\reviews`, and `mandate-research-sources` is `.local\research-sources`.
+
+**S48 did not land.** The July stack (`e2b98c81`) lists S48, but only S51's part of that overlay is in `sprint/july`. S48's own files are not: `field_department_proposal.json`, `s48-kernel-gaps.test.ts` and `s48-condition-reports.test.ts`. They are staged in `sprint-fixes-play` and in `.local\reviews\staged\s48-s51-kernel-gaps-and-reaffirmation-staged.patch`. On resume the lead decides whether S48 is rebuilt on `sprint/july` or dropped.
+
+Status: paused (no lane running; S157 held; S48 to be ruled on)
