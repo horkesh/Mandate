@@ -39,7 +39,7 @@ These are numbered, never reused, and changed only by a new record that supersed
 | [0033](0033-forces-scale-and-data-sources.md) | Transfers name a force, not divisions one by one; force blocks fit the period; data comes from public-domain sources | accepted; amended by 0040; extended by 0108 |
 | [0034](0034-one-standing-steward.md) | One standing steward lane from Phase 0 | accepted; amended by 0045, 0047 |
 | [0035](0035-the-stack.md) | The stack, and a map-rendering tripwire | accepted; amended by 0043 |
-| [0036](0036-the-title.md) | The game is called By Order of the President; Mandate stays the engine's codename | accepted |
+| [0036](0036-the-title.md) | The game is called By Order of the President; Mandate stays the engine's codename | accepted; amended by 0140 |
 | [0037](0037-commercial-prove-it-first.md) | Commercial, but prove the hook before spending | accepted; extended by 0039 |
 | [0038](0038-no-live-ai-on-steam-until-cleared.md) | No live AI in the Steam build until Valve clears bring-your-own-key | accepted; extended by 0039 |
 | [0039](0039-positioning-and-go-no-go.md) | Positioning, price and the go or no-go bands | accepted; amended by 0040 |
@@ -143,3 +143,4 @@ These are numbered, never reused, and changed only by a new record that supersed
 | [0137](0137-the-root-holds-what-it-grants.md) | A faction's root authority holds every mode of movement its grants convey | accepted |
 | [0138](0138-the-grammar-of-the-july-orders.md) | The grammar of the July orders: a governor's sending, staged legs, bounded intake and handover, successive organisation, receipt conditions and station rules | accepted |
 | [0139](0139-a-papers-retention-clause-governs.md) | An order to send the surplus keeps what its own words name | accepted |
+| [0140](0140-one-folder-for-the-game.md) | The project folder is By Order Of The President, and everything for the game lives inside it | accepted |

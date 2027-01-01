@@ -1,6 +1,6 @@
 # 0036: The game is called *By Order of the President*; Mandate stays the engine's codename
 
-Status: accepted (2026-11-14). The owner chose the title from a collision check (`docs/research/2026-11-14-name-collisions.md`): "Yes, I like it."
+Status: accepted (2026-11-14). The owner chose the title from a collision check (`docs/research/2026-11-14-name-collisions.md`): "Yes, I like it." Amended by 0140 (the folder's name).
 
 ## Context
 
